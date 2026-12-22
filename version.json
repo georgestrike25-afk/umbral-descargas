@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.4",
+  "versionCode": 10,
+  "versionName": "2.5",
   "url": "https://raw.githubusercontent.com/georgestrike25-afk/umbral-descargas/main/Umbral.apk",
-  "notas": "Al arrastrar el dedo, la hoja ahora gira sobre el lomo como en un libro de verdad. Las opciones de cómo se pasa de página ahora dicen hacia dónde se mueve el texto. La apertura dura un poco más y tiene sonido."
+  "notas": "La animación de apertura ahora es el video del libro que se abre, con sus mariposas y su sonido. Se puede saltear tocando la pantalla y apagar el sonido desde el menú."
 }
