@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.6",
+  "versionCode": 12,
+  "versionName": "2.7",
   "url": "https://raw.githubusercontent.com/georgestrike25-afk/umbral-descargas/main/Umbral.apk",
-  "notas": "Dos arreglos: ya no se ve la biblioteca un instante antes de la animación de apertura, y la hoja que gira al arrastrar el dedo ahora es opaca, así no se leen dos páginas encimadas."
+  "notas": "Arrastrar el dedo ahora sí pasa la página: la capa de toques se quedaba con el gesto. La tapa del libro queda sola en la primera página, y debajo de las opciones de pasada hay una muestra animada de cada una."
 }
