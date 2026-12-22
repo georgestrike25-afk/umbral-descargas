@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.8",
+  "versionCode": 14,
+  "versionName": "2.9",
   "url": "https://raw.githubusercontent.com/georgestrike25-afk/umbral-descargas/main/Umbral.apk",
-  "notas": "La lectura en voz alta ahora pasa la página sola para que lo que suena esté siempre a la vista, salte las páginas que salte. En modo continuo acompaña con el desplazamiento."
+  "notas": "Un libro que todavía no empezaste abre en la tapa. Si ya venías leyendo, sigue abriendo donde lo dejaste."
 }
